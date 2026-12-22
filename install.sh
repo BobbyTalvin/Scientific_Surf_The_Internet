@@ -306,7 +306,7 @@ http {
       listen [::]:443 ssl ipv6only=on;
       ssl_certificate       /usr/local/etc/v2ray/v2ray.crt;
       ssl_certificate_key   /usr/local/etc/v2ray/v2ray.key;
-      ssl_protocols         TLSv1 TLSv1.1 TLSv1.2;
+      ssl_protocols         TLSv1 TLSv1.1 TLSv1.2 TLSv1.3;
       ssl_ciphers           HIGH:!aNULL:!MD5;
       server_name           $domain;
       location /ray {
